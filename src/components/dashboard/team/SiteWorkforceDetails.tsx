@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowLeft, Search, ChevronDown, ChevronLeft, ChevronRight, FileSpreadsheet, FileText, FileDown, ArrowUpDown } from 'lucide-react'
 import { NavKey } from '../Sidebar'
-import { EmploymentType, sites, Site, sitePresent, siteTotal, attendancePct, statusFromPct } from './teamData'
+import { EmploymentType, sites, Site, attendancePct, statusFromPct } from './teamData'
 import { StatusBadge } from './ui'
 import { exportSites, ColKey, cols, cellValue } from './siteDetailsUtils'
 

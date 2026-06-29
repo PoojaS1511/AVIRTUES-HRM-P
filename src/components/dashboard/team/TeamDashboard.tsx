@@ -18,7 +18,7 @@ export function TeamDashboard({ onNavigate }: { onNavigate: (k: NavKey) => void 
   const [view, setView] = useState<'dashboard' | 'details'>('dashboard')
 
   return (
-    <div className="max-w-[1800px] mx-auto space-y-3">
+    <div className="max-w-[1800px] mx-auto space-y-2">
       <TeamFilters
         dateRange={dateRange}
         onDateRange={setDateRange}
@@ -35,11 +35,11 @@ export function TeamDashboard({ onNavigate }: { onNavigate: (k: NavKey) => void 
           <SiteWorkforceDetails empType={empType} onBack={() => setView('dashboard')} onNavigate={onNavigate} />
         </div>
       ) : (
-        <div className="space-y-3 animate-fade-in">
+        <div className="space-y-2 animate-fade-in">
           <TeamKPICards empType={empType} onNavigate={onNavigate} />
           <EmploymentOverview empType={empType} onEmpType={setEmpType} />
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-2">
             <div className="lg:col-span-2">
               <SiteWorkforceTable
                 empType={empType}
@@ -54,7 +54,7 @@ export function TeamDashboard({ onNavigate }: { onNavigate: (k: NavKey) => void 
             </div>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-2">
             <div className="lg:col-span-1">
               <NeedsAttention onNavigate={onNavigate} />
             </div>

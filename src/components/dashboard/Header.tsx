@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
-import { Search, Bell, ChevronDown, Menu, LogOut, User, Settings, HelpCircle, Keyboard } from 'lucide-react'
+import { Search, Bell, ChevronDown, Menu, LogOut, User, Settings, HelpCircle } from 'lucide-react'
 import { Modal } from '../ui/Modal'
 
 interface HeaderProps {
@@ -116,10 +116,10 @@ export function Header({ onSidebarToggle, onLogout }: HeaderProps) {
                       </div>
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center justify-between gap-1 mb-0.5">
-                          <p className="text-sm font-semibold text-heading truncate">{notif.title}</p>
-                          <span className="text-xs text-muted flex-shrink-0">{notif.time}</span>
+                          <p className="text-xs font-semibold text-heading truncate">{notif.title}</p>
+                          <span className="text-[10px] text-muted flex-shrink-0">{notif.time}</span>
                         </div>
-                        <p className="text-sm text-gray-500 leading-5 break-words">{notif.desc}</p>
+                        <p className="text-[11px] text-gray-500 leading-4 break-words">{notif.desc}</p>
                       </div>
                     </div>
                   ))}

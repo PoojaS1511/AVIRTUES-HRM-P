@@ -36,23 +36,23 @@ function KpiCard({ kpi, onNavigate, index }: { kpi: Kpi; onNavigate: (k: NavKey)
     <button
       onClick={() => onNavigate(kpi.nav)}
       style={{ animationDelay: `${index * 50}ms` }}
-      className="animate-slide-up text-left bg-surface rounded-xl border border-border p-3 shadow-sm hover:shadow-md hover:-translate-y-0.5 hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-primary/30"
+      className="animate-slide-up text-left bg-surface rounded-lg border border-border p-3 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-primary/30"
     >
       <div className="flex items-start justify-between">
         <div className="min-w-0">
-          <p className="text-[11px] font-medium tracking-wide text-gray-500 truncate">{kpi.title}</p>
-          <p className="text-2xl font-bold text-heading mt-0.5 tabular-nums leading-none">{value}</p>
+          <p className="text-[10px] font-bold uppercase tracking-wider text-gray-500 truncate">{kpi.title}</p>
+          <p className="text-xl font-black text-heading mt-1 tabular-nums leading-none">{value}</p>
         </div>
-        <div className={`w-8 h-8 rounded-lg ${kpi.tone} flex items-center justify-center flex-shrink-0`}>
-          <kpi.icon className="w-4 h-4" />
+        <div className={`w-7 h-7 rounded-lg ${kpi.tone} flex items-center justify-center flex-shrink-0`}>
+          <kpi.icon className="w-3.5 h-3.5" />
         </div>
       </div>
-      <div className="flex items-center gap-1.5 mt-2">
-        <span className={`flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[10px] font-semibold ${t.bg} ${t.color}`}>
-          <t.icon className="w-2.5 h-2.5" />
+      <div className="flex items-center gap-1 mt-1.5">
+        <span className={`flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[9px] font-semibold ${t.bg} ${t.color}`}>
+          <t.icon className="w-2 h-2" />
           {kpi.delta}
         </span>
-        <span className="text-[10px] text-muted truncate">{kpi.compare}</span>
+        <span className="text-[9px] text-muted truncate">{kpi.compare}</span>
       </div>
     </button>
   )
@@ -72,7 +72,7 @@ export function TeamKPICards({ empType, onNavigate }: { empType: EmploymentType;
   ]
 
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+    <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2">
       {kpis.map((kpi, i) => (
         <KpiCard key={kpi.title} kpi={kpi} index={i} onNavigate={onNavigate} />
       ))}
